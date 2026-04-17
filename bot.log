@@ -1,0 +1,4 @@
+2026-04-18 00:00:44,999 - INFO - REQUEST: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1776450644998, 'signature': 'a4ec7303cc4ba6384a561f1b5a9496303641fe0812e673c82559b47417de85d1'}
+2026-04-18 00:00:46,046 - INFO - RESPONSE: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-04-18 00:01:06,751 - INFO - REQUEST: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'timestamp': 1776450666751, 'price': 60000.0, 'timeInForce': 'GTC', 'signature': '9dd4ca1fc5cef0966f1867306df0ec702ee8689ba79aa3fe151ad141449f1f76'}
+2026-04-18 00:01:07,653 - INFO - RESPONSE: {'code': -2014, 'msg': 'API-key format invalid.'}
